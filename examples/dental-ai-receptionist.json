@@ -1,0 +1,111 @@
+{
+  "market": "AI phone receptionist for US dental offices",
+  "currency": "USD",
+  "year": 2026,
+  "facts": [
+    {
+      "id": "F1",
+      "label": "Dental offices with paid staff",
+      "low": 135665,
+      "base": 135665,
+      "high": 138795,
+      "unit": "office",
+      "kind": "sourced",
+      "url": "https://www.ada.org/resources/research/health-policy-institute/dental-practice-research",
+      "data_year": 2023,
+      "note": "US Census County Business Patterns 2023, as given by the ADA. High is the BLS QCEW count for Q4 2025, as listed at https://nodilist.com/dentists/how-many-dentists/"
+    },
+    {
+      "id": "F2",
+      "label": "Yearly price per office",
+      "low": 3588,
+      "base": 6000,
+      "high": 10800,
+      "unit": "USD/office/year",
+      "kind": "assumption",
+      "note": "Low: $299 a month list price (https://www.cloudtalk.io/blog/dentina-ai-pricing/). Base $500 and high $900 a month: the usual single-office range at https://www.dentalbase.ai/blogs/ai-dental-receptionist-cost-2026-pricing-breakdown"
+    },
+    {
+      "id": "F3",
+      "label": "Offices not in a DSO",
+      "low": 0.7,
+      "base": 0.83,
+      "high": 0.88,
+      "unit": "share",
+      "kind": "assumption",
+      "note": "17% of US dentists were in a dental support organisation (DSO) in 2025 (ADA). Dentists stand in for offices here"
+    },
+    {
+      "id": "F4",
+      "label": "Offices on supported practice software",
+      "low": 0.5,
+      "base": 0.65,
+      "high": 0.8,
+      "unit": "share",
+      "kind": "assumption",
+      "note": "No public figure found, so this is a guess. Verify it first"
+    },
+    {
+      "id": "F5",
+      "label": "Receptionists in dental offices",
+      "base": 83950,
+      "unit": "receptionist",
+      "kind": "sourced",
+      "url": "https://www.bls.gov/oes/2023/May/oes434171.htm",
+      "data_year": 2023
+    },
+    {
+      "id": "F6",
+      "label": "Mean yearly wage",
+      "base": 42460,
+      "unit": "USD/receptionist/year",
+      "kind": "sourced",
+      "url": "https://www.bls.gov/oes/2023/May/oes434171.htm",
+      "data_year": 2023
+    },
+    {
+      "id": "F7",
+      "label": "Work time on calls the AI can take",
+      "low": 0.2,
+      "base": 0.35,
+      "high": 0.5,
+      "unit": "share",
+      "kind": "assumption",
+      "note": "No time study found, so this is a guess"
+    }
+  ],
+  "methods": [
+    {
+      "id": "bottom_up",
+      "label": "Offices x price",
+      "primary": true,
+      "segments": [
+        {
+          "name": "All staffed offices",
+          "chain": [
+            "F1",
+            "F2"
+          ],
+          "sam": [
+            "F3",
+            "F4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "labour",
+      "label": "Reception pay replaced",
+      "segments": [
+        {
+          "name": "Phone work",
+          "chain": [
+            "F5",
+            "F6",
+            "F7"
+          ]
+        }
+      ]
+    }
+  ]
+}

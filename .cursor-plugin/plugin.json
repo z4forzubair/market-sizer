@@ -1,0 +1,22 @@
+{
+  "name": "market-sizer",
+  "displayName": "Market Sizer",
+  "version": "0.1.0",
+  "description": "Find how big a market is for a product or startup idea. Live web research, a source for every number found, maths done by a script, a second method as a cross-check, competitors, and a short report.",
+  "author": {
+    "name": "Muhammad Zubair"
+  },
+  "homepage": "https://github.com/z4forzubair/market-sizer",
+  "repository": "https://github.com/z4forzubair/market-sizer",
+  "license": "MIT",
+  "keywords": [
+    "market-research",
+    "tam",
+    "sam",
+    "market-sizing",
+    "startup",
+    "competitor-research",
+    "pitch-deck",
+    "agent-skills"
+  ]
+}

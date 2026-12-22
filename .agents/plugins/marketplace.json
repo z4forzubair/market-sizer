@@ -1,0 +1,17 @@
+{
+  "name": "market-sizer",
+  "plugins": [
+    {
+      "name": "market-sizer",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

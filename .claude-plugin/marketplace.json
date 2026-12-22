@@ -1,0 +1,14 @@
+{
+  "name": "market-sizer",
+  "owner": {
+    "name": "Muhammad Zubair"
+  },
+  "description": "market-sizer: market size research with sources and checked maths.",
+  "plugins": [
+    {
+      "name": "market-sizer",
+      "source": "./",
+      "description": "Find how big a market is for a product or startup idea. Live web research, a source for every number found, maths done by a script, a second method as a cross-check, competitors, and a short report."
+    }
+  ]
+}
